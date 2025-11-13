@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Poopins-Bold.ttf';
+}
+
+.main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: hsl(0, 0%, 84%);
+}
+
+.card {
+    width: 100%;
+    background: white;
+    box-shadow: 0 1px 10px rgb(8, 8, 8);
+    position: relative;
+    padding: 50px;
+    max-width: 500px;
+    height: 430px;
+    border-radius: 25px;
+}
+
+.inputs {
+    display: flex;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* .input-box input {
+    border: 1px solid gray;
+    border-radius: 8px;
+
+} */
+
